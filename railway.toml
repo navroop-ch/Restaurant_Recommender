@@ -1,0 +1,8 @@
+# Root Railway configuration - This will show multiple services
+# Railway will detect services based on the railway.toml files in subdirectories
+
+[build]
+builder = "nixpacks"
+
+# This file helps Railway understand the project structure
+# Individual services are defined in their respective directories
