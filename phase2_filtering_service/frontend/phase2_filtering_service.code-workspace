@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../phase1_data_pipeline"
+		},
+		{
+			"path": "../../docs"
+		}
+	]
+}

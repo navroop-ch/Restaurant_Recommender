@@ -1,0 +1,12 @@
+{
+  "rows_raw": 51717,
+  "rows_missing_name_removed": 0,
+  "rows_deduplicated": 38904,
+  "rows_processed": 12813,
+  "null_restaurant_name": 0,
+  "null_location": 11,
+  "null_cuisine": 26,
+  "null_estimated_cost": 67,
+  "null_rating": 3259,
+  "null_row_hash": 0
+}

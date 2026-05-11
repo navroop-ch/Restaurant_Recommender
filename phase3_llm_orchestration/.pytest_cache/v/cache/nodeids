@@ -1,0 +1,4 @@
+[
+  "tests/test_service.py::test_fallback_triggers_when_llm_call_fails",
+  "tests/test_service.py::test_llm_recommendations_are_parsed_with_guardrails"
+]
