@@ -1,0 +1,7 @@
+[tool.vercel]
+# This is a Next.js project, not a Python project
+framework = "nextjs"
+
+[build]
+# Explicitly disable Python detection
+tool = "node"
