@@ -8,5 +8,7 @@ services:
     envVars:
       - key: PHASE2_DATA_PATH
         value: data/processed/zomato_processed_latest.parquet
+      - key: DATA_DOWNLOAD_URL
+        value: https://github.com/navroop-ch/Restaurant_Recommender/releases/download/data/zomato_processed_latest.parquet
       - key: PYTHON_VERSION
         value: 3.11.0
