@@ -1,0 +1,16 @@
+[build]
+builder = "nixpacks"
+
+[deploy]
+startCommand = "uvicorn src.phase3_llm_orchestration.app:app --host 0.0.0.0 --port $PORT"
+healthcheckPath = "/health"
+healthcheckTimeout = 100
+restartPolicyType = "on_failure"
+# Specify this is the root directory for this service
+rootDirectory = "."
+
+[[services]]
+name = "phase3-llm"
+source = "."
+[services.ports]
+port = 8000

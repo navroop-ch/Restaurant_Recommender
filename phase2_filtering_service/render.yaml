@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: phase2-filtering-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn src.phase2_filtering_service.app:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PHASE2_DATA_PATH
+        value: data/processed/zomato_processed_latest.parquet
+      - key: PYTHON_VERSION
+        value: 3.11.0
